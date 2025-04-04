@@ -105,6 +105,7 @@ Automatically clears HTTP cache and cookies when the browser or a tab is closed,
 
 - **Canvas Fingerprinting Protection**
 - **User-Agent Spoofing**
+- **WebRTC Protection/Block**
 - **WebGL Fingerprinting Protection**
 - **Font Fingerprinting Protection**
 - **Media Device Enumeration Blocking**
