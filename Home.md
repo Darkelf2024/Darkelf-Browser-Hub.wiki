@@ -46,7 +46,6 @@ We welcome community feedback and contributions to enhance the security of Darke
 
 - Darkelf Extreme Privacy - Released
 - Darkelf OSINT Version - Released 
-- Darkelf Privacy Version - Released
 
 Each browser type can be modified within the Python code. Pick a style that suits your needs.
 
