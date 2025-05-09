@@ -2,6 +2,61 @@
 
 Welcome to the Darkelf Browser Wiki! This wiki provides comprehensive information about the Darkelf Browser, its features, installation guides, and much more.
 
+---
+
+# Darkelf Browser v3.0 🚀  
+**Enhanced Security | Ultimate Privacy | Cutting-Edge Technology**
+
+## 🌟 Key Features
+
+### 🔒 Privacy and Security
+
+- **Tor Integration**: Anonymize all browsing with native Tor network support, including `.onion` sites.
+- **Tor DNS Resolver**: Protect against trackers, ads, and phishing at the DNS level.
+- **DoH/DoT Fallback**: Automatically routes DNS over HTTPS (DoH) and DNS over TLS (DoT) through Cloudflare when Tor is unavailable.
+- **Forensic-Resistant Sessions**: RAM-only storage ensures no data persists after shutdown.
+- **Sandboxing**: Isolate processes to prevent unauthorized access.
+- **Anti-Fingerprinting**: Blocks canvas/WebGL fingerprinting, spoofs user agents, and hides hardware details.
+- **Quantum Encryption**: Post-quantum hybrid encryption with Kyber768/1024 + X25519 and standalone editions. *(Awaiting Release)*
+
+### 🛡️ Advanced Security Measures
+
+- **Custom Ad Blocker**: Blocks domains, trackers, and dynamic ads.
+- **NoScript Filtering**: Blocks untrusted scripts and integrates with the ad blocker.
+- **HTTPS Enforcement**: Upgrades HTTP requests to HTTPS automatically.
+- **CSP Enhancements**: Prevents XSS and injection attacks via strict policies.
+- **Automatic Cookie & Cache Clearing**: Clears browsing data on exit.
+
+---
+
+## 🔍 Anti-Forensics Capabilities
+
+### Darkelf Browser: Robust Anti-Forensics Measures for Privacy and Security
+
+- **Forensic Tool Detection**: Detects tools like Wireshark, Volatility, Ollydbg, etc., and triggers a self-destruct sequence.
+- **Self-Destruct Sequence**: Secure deletion of sensitive data with 7-pass (DoD 5220.22-M standard) overwrites.
+- **Disable Swap Memory**: Prevents disk writes by disabling swap memory on all supported OS.
+- **Secure File Deletion**: Implements multi-pass overwriting for unrecoverable file deletion.
+- **Encrypted & Obfuscated Cookie Management**: SHA-256 hashing and Fernet cipher ensure secure cookie handling.
+- **Memory Wiping**: Clears all sensitive memory during shutdown.
+- **Dynamic Path Resolution & Randomized Monitoring**: Adds stealth and unpredictability to forensic tool detection.
+- **Auto-Destruct on Exit**: Shuts down Tor and wipes session data when the browser exits.
+
+### Additional Highlights
+
+- **Stealth Log Integration**: Logs suspicious activity with tight access controls; logs self-delete securely.
+- **Network Protection**: Introduces jitter, padding, and obfuscation to complicate traffic analysis.
+- **Tor Obfuscation**: Encrypts and pads SOCKS proxy messages with randomized routing intervals.
+- **Advanced Anti-Fingerprinting**: Defends against Canvas API, WebGL, WebRTC tracking, and spoofs system/browser properties.
+- **Metadata Stripping**: Removes identifying metadata from downloads like JPEGs, PNGs, PDFs.
+- **Custom Chromium Flags**: Uses hardened flags to disable WebRTC, WebGL, prefetching, and third-party cookies. Forces incognito mode.
+- **Quantum-Resistant Encryption**: Incorporates ChaCha20, AES-GCM, RSA, ECDH, and post-quantum Kyber768/1024 editions.
+- **Comprehensive Sandboxing**: Blocks local storage, IndexedDB, insecure content, and enforces strict XSS auditing.
+
+For more, see the full [Anti-Forensics Documentation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Anti-Forensics.md)
+
+---
+
 ## Overview
 
 Darkelf Browser is a privacy-focused web browser that prioritizes user security and privacy. It includes advanced features such as anti-fingerprinting, ad-blocking, and encryption technologies.
@@ -9,25 +64,34 @@ Darkelf Browser is a privacy-focused web browser that prioritizes user security 
 ## Key Features
 
 ### Tor DNS Integration
-The Darkelf Browser features Tor DNS, which improves privacy by blocking trackers, ads, and phishing sites at the network level.
+
+Blocks trackers, ads, and phishing sites at the DNS level.
 
 ### Tor Integration for Anonymity
-Darkelf Browser integrates seamlessly with the Tor network, allowing users to anonymize their browsing activity and further safeguard their privacy.
 
-### Onion Routing in Darkelf Browser
-Enhances privacy by routing all browsing traffic through the Tor network, anonymizing the user's activity.
+Routes all traffic through the Tor network for anonymous browsing.
 
-### Content Security Policy (CSP) Enhancements
-Mitigates various forms of attacks such as cross-site scripting (XSS) and data injection.
+### Onion Routing
 
-### Sandboxing for Enhanced Security
-Isolates potential security vulnerabilities and prevents unauthorized access to critical system resources.
+Enhances privacy by anonymizing user activity across multiple Tor nodes.
 
-### CHACHA20 Encryption with x25519 Key Exchange
-Ensures secure communication and data integrity with advanced encryption algorithms.
+### CSP Enhancements
+
+Mitigates attacks such as XSS and data injection.
+
+### Sandboxing
+
+Isolates browser processes to prevent system-level access.
+
+### CHACHA20 Encryption + x25519
+
+Ensures secure and private communication using modern cryptography.
 
 ### Community Collaboration
-We welcome community feedback and contributions to enhance the security of Darkelf Browser.
+
+We welcome open-source contributions and community feedback.
+
+---
 
 ## Installation Guides
 
@@ -38,144 +102,127 @@ We welcome community feedback and contributions to enhance the security of Darke
 
 ## System Compatibility
 
-- macOS (Intel & Apple Silicon) – Ready
-- Linux - Ready
-- Windows - Ready
+- macOS (Intel & Apple Silicon)
+- Linux
+- Windows
 
-## Variations/Types
+## Variations
 
-- Darkelf Extreme Privacy - Released
-- Darkelf OSINT Version - Released 
+- **Darkelf Extreme Privacy** – Released
+- **Darkelf OSINT Version** – Released
 
-Each browser type can be modified within the Python code. Pick a style that suits your needs.
+Can be modified via Python code to suit user needs.
+
+---
 
 ## Security Features
 
-### Sandboxing
-Provides an additional layer of security by containing potential threats within the browser's sandboxed environment.
-
-### Custom Ad Blocker
-Blocks ads and trackers to ensure an ad-free browsing experience.
-
-### NoScript Filtering
-Blocks potentially harmful scripts from executing, reducing the risk of malicious code execution.
-
-### HTTPS Enforcement
-Automatically upgrades HTTP requests to HTTPS, ensuring encrypted communication whenever possible.
-
-### Anti-Fingerprinting
-Implements various techniques to spoof browser characteristics and protect against fingerprinting.
-
-### Tor Network Integration
-Optional integration with the Tor network for anonymous browsing by routing traffic through multiple nodes.
-
-### Clear Cookies and Cache on Exit
-Automatically clears HTTP cache and cookies when the browser or a tab is closed, maintaining privacy.
+- **Sandboxing**
+- **Custom Ad Blocker**
+- **NoScript Filtering**
+- **HTTPS Enforcement**
+- **Anti-Fingerprinting**
+- **Tor Network Integration**
+- **Clear Cookies and Cache on Exit**
 
 ## Encryption Features
 
-- **ChaCha20 Cipher**: Ensures data integrity and confidentiality.
-- **RSA and X25519**: Provides key exchange and digital signatures for additional security.
-- **Quantum Encryption**: Advanced security against future quantum computing threats.
+- **ChaCha20**, **AES-GCM**
+- **RSA**, **X25519**
+- **Quantum Encryption** – Kyber768/1024 (coming soon)
 
 ## Privacy Features
 
-- **JavaScript Control**: Allows users to enable or disable JavaScript, reducing the risk of malicious scripts.
-- **Cookie Management**: Offers control over data stored by websites.
-- **Geolocation Control**: Prevents websites from accessing the user's physical location.
-- **Device Orientation and Media Device Blocking**: Prevents websites from accessing this data.
-- **Home Page with Integrated Search**: A customizable home page with integrated DuckDuckGo search.
+- JavaScript Control  
+- Cookie Management  
+- Geolocation Blocking  
+- Media & Device Blocking  
+- DuckDuckGo Search on Home Page  
 
 ## Additional Features
 
-- **Debounce Resize Function**: Optimizes performance by efficiently handling resize events.
-- **Download Manager**: Manages and tracks downloads securely.
-- **Security Settings Dialog**: A user interface to configure various security settings.
-- **Toolbar and Menu Bar**: Provides quick access to navigation controls, search bar, and security settings.
-- **Session Management**: Supports restoring the previous session, including tabs and their state.
+- Debounce Resize  
+- Download Manager  
+- Security Settings UI  
+- Toolbar and Menu  
+- Session Restoration  
 
 ## Adblock Features
 
-- **Domain Blocking**: Blocks requests to specific domains, preventing unwanted content from loading.
-- **Rule-Based Filtering**: Enables filtering based on content type.
-- **Adblock Pattern Management**: Aggregates adblock patterns from multiple sources.
-- **Tracking Protection**: Prevents requests to known tracking domains.
+- Domain Blocking  
+- Rule-Based Filtering  
+- Pattern Aggregation  
+- Tracking Protection  
 
 ## Anti-Fingerprinting Techniques
 
-- **Canvas Fingerprinting Protection**
-- **User-Agent Spoofing**
-- **WebRTC Protection/Block**
-- **WebGL Fingerprinting Protection**
-- **Font Fingerprinting Protection**
-- **Media Device Enumeration Blocking**
-- **Timezone Spoofing**
-- **Language and Locale Spoofing**
-- **Screen Resolution and Color Depth Spoofing**
-- **Hardware Concurrency Spoofing**
-- **Audio Fingerprinting Protection**
-- **Battery Status API Blocking**
-- **Network Information API Blocking**
-- **ETag and Cache-Control Manipulation**
+- Canvas/WebGL/WebRTC Protection  
+- User-Agent Spoofing  
+- Media Device/Audio Blocking  
+- Screen/Timezone Spoofing  
+- Battery/Network Info Blocking  
+- Hardware Concurrency Obfuscation  
+- Cache-Control/ETag Manipulation  
 
 ## Themes
 
-- **Dark Theme**
-- **White Theme**
+- Dark Theme  
+- White Theme  
 
-Themes are based on an auto-detection system of user preferences. The browser adapts its theme to match the system-wide preferences set by the user on their operating system.
+Themes adapt to OS-level user preferences.
 
 ## Hot Key Functions
 
-- **Back**
-- **Forward**
-- **Reload**
-- **Zoom In/Out**
-- **Add Multiple Tabs**
-- **Open/Close Tabs**
-- **History Log: Open/Close**
-- **Toggle Fullscreen Mode**
+- Back/Forward  
+- Reload  
+- Zoom  
+- Add/Open/Close Tabs  
+- History Log  
+- Fullscreen Toggle  
 
-## Known Issues & Future Improvements
+---
+
+## Known Issues
 
 ### Adblockparser Accuracy
-The adblockparser tool is not 100% accurate in identifying and blocking all ads and trackers.
 
-### Suggestions for Improvement
-- Continuously update and refine filter lists.
-- Enhance parsing algorithms to address modern web structures.
-- Conduct additional testing across a wider range of websites.
+- Not fully accurate in all use cases  
+- **Planned Improvements**:
+  - Refine filters  
+  - Improve algorithms  
+  - Test across more sites  
 
-## Future Implementation
+## Future Roadmap
 
-- Implementation of Hybrid Encryption with Kyber512/768 + X25519 Hybrid Post-Quantum Encryption.
-- iOS/Android App Creation.
-- Desktop App dmg, exe for Mac/Windows.
-- Render YouTube FullScreen Mode Fix - In Progress.
+- Hybrid Encryption (Kyber512/768 + X25519)
+- iOS/Android Support
+- Desktop App (DMG/EXE)
+- YouTube Fullscreen Fix *(In Progress)*
+
+---
 
 ## Contributors
 
-- **Dr. Kevin Moore** ([Darkelf2024](https://github.com/Darkelf2024/Darkelf2024)) - Creator, lead developer.
-- **Kevin Nguyen** ([KevinVinhN](https://github.com/KevinVinhN)) – Assisted in testing boot-up, analyzing errors, and identifying possible fixes.
+- **Dr. Kevin Moore** ([Darkelf2024](https://github.com/Darkelf2024/Darkelf2024)) – Creator
+- **Kevin Nguyen** ([KevinVinhN](https://github.com/KevinVinhN)) – Testing & Debugging
 
-See the full [Contributors List](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Contributors.md).
 
-## Acknowledgments & Tools Used
+[View All Contributors](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Contributors.md)
 
-- **Heapy** – Used for memory leak testing.
-- **ChatGPT by OpenAI** – Assisted with code optimization and error analysis.
-- **GitHub Copilot Pro** – Provided AI-powered code suggestions and enhancements.
-- **Bandit Scan** – Used for static security analysis of Python code.
-- **CodeQL Scan** – Performed semantic code analysis to detect vulnerabilities.
-- **Semgrep** – Used for lightweight static analysis and security scanning.
+---
 
-## Feedback and Contributions
+## Acknowledgments & Tools
 
-Your feedback is invaluable to the growth and improvement of Darkelf Browser. If you have suggestions, ideas, bug reports, or feature requests, please don’t hesitate to:
-- [Open an issue](https://github.com/Darkelf2024/Darkelf-Browser/issues)
-- Reach out directly via the project’s contact channels.
+- **Heapy** – Memory analysis  
+- **ChatGPT** – Code optimization  
+- **GitHub Copilot Pro** – AI suggestions  
+- **Bandit, CodeQL, Semgrep** – Static code analysis  
 
-## License & Terms of Use
+---
 
-Darkelf Browser is licensed under **LGPL**, but additional **terms of use** apply.  
-Read the full [Terms of Use](Terms.md) and the [Export Compliance Notice](ExportComplianceNotice.md).
+## License & Terms
+
+Licensed under **LGPL**  
+Additional terms apply:  
+- [Terms of Use](Terms.md)  
+- [Export Compliance Notice](ExportComplianceNotice.md)  
