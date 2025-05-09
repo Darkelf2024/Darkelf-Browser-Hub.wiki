@@ -2,6 +2,18 @@
 
 Welcome to the Darkelf Browser Wiki! This wiki provides comprehensive information about the Darkelf Browser, its features, installation guides, and much more.
 
+Visit our official website: [**darkelfbrowser.com**](https://darkelfbrowser.com)
+
+Join our community on **Discord** for additional resources including:
+- Walkthroughs
+- Pip installation guides
+- Homebrew installation instructions
+- Screenshots
+- Videos
+- Real-time support and discussion
+
+Stay connected and get the most out of Darkelf Browser!
+
 ---
 
 # Darkelf Browser v3.0 🚀  
