@@ -109,7 +109,8 @@ We welcome open-source contributions and community feedback.
 ## Variations
 
 - **Darkelf Extreme Privacy** – Released
-- **Darkelf OSINT Version** – Released
+- **Darkelf OSINT Stealth Version** – Released
+_ **Darkelf OSINT TraceLabs Edition** - Released
 
 Can be modified via Python code to suit user needs.
 
