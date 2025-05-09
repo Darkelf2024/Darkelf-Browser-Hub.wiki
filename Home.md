@@ -31,7 +31,7 @@ We welcome community feedback and contributions to enhance the security of Darke
 
 ## Installation Guides
 
-- [Darkelf Installation Guide](DarkelfInstallationGuide.md)
+- [Darkelf Installation Guide](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Darkelf%20Installation.md)
 - [Tor Installation Guide](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Tor%20Installation%20Guide.md)
 - [Kyber Installation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Kyber%20Installation.md)
 - [Rust Installation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Rust%20Installation%20Guide.md)
