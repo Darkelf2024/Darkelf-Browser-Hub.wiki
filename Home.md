@@ -109,7 +109,7 @@ We welcome open-source contributions and community feedback.
 
 - [Darkelf Installation Guide](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Darkelf%20Installation.md)
 - [Tor Installation Guide](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Tor%20Installation%20Guide.md)
-- [Kyber Installation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Kyber%20Installation.md)
+- [ML-KEM-1024/HYBRID Installation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/ML-KEM%201024%20Installation.md)
 - [Rust Installation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Rust%20Installation%20Guide.md)
 
 ## System Compatibility
