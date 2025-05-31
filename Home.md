@@ -62,7 +62,7 @@ Stay connected and get the most out of Darkelf Browser!
 - **Advanced Anti-Fingerprinting**: Defends against Canvas API, WebGL, WebRTC tracking, and spoofs system/browser properties.
 - **Metadata Stripping**: Removes identifying metadata from downloads like JPEGs, PNGs, PDFs.
 - **Custom Chromium Flags**: Uses hardened flags to disable WebRTC, WebGL, prefetching, and third-party cookies. Forces incognito mode.
-- **Quantum-Resistant Encryption**: Incorporates ChaCha20, AES-GCM, RSA, ECDH, and post-quantum Kyber768/1024 editions.
+- **Quantum-Resistant Encryption**: Incorporates ChaCha20, AES-GCM, RSA, ECDH, and post-quantum ML-KEM-768/1024 editions.
 - **Comprehensive Sandboxing**: Blocks local storage, IndexedDB, insecure content, and enforces strict XSS auditing.
 
 For more, see the full [Anti-Forensics Documentation](https://github.com/Darkelf2024/Darkelf-Browser/blob/main/Anti-Forensics.md)
