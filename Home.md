@@ -142,7 +142,7 @@ Can be modified via Python code to suit user needs.
 
 - **ChaCha20**, **AES-GCM**
 - **RSA**, **X25519**
-- **Quantum Encryption** – Kyber768/1024 (coming soon)
+- **Quantum Encryption** – ML-KEM-768/1024 (coming soon)
 
 ## Privacy Features
 
@@ -207,7 +207,7 @@ Themes adapt to OS-level user preferences.
 
 ## Future Roadmap
 
-- Hybrid Encryption (Kyber512/768 + X25519)
+- Hybrid Encryption (ML-KEM-768/1024 + X25519)
 - iOS/Android Support
 - Desktop App (DMG/EXE)
 - YouTube Fullscreen Fix *(In Progress)*
